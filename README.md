@@ -81,45 +81,6 @@ Using visual information captured through a camera, the project investigates how
 ---
 
 <!-- ================================================== -->
-<!--                  LEARNING                         -->
-<!-- ================================================== -->
-
-## 📚 Currently Exploring
-
-Some topics I'm actively interested in understanding more deeply:
-
-| Area | Topics |
-|---|---|
-| Deep Learning | Neural networks, architectures, optimization |
-| NLP | Transformers, attention, embeddings |
-| Computer Vision | Image processing, tracking, visual recognition |
-| AI | Model fine-tuning, evaluation, representation learning |
-| Computing | Algorithms, computational foundations |
-| Research | Experimental design, statistical analysis |
-
----
-
-<!-- ================================================== -->
-<!--                 BEYOND CODE                       -->
-<!-- ================================================== -->
-
-## ✨ Beyond Code
-
-...
-
----
-
-<!-- ================================================== -->
-<!--                   APPROACH                        -->
-<!-- ================================================== -->
-
-## 🧭 Principles & Approach
-
-...
-
----
-
-<!-- ================================================== -->
 <!--                    CONNECT                        -->
 <!-- ================================================== -->
 
