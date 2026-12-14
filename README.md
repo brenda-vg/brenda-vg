@@ -34,27 +34,40 @@ Even this.
 
 ---
 
-<div style="margin-bottom: 80px;"></div>
+<br><br><br><br>
 
 <!-- ================================================== -->
 <!--                    NAVIGATION                     -->
 <!-- ================================================== -->
 
-## ✧ Featuring
+<div align="center">
 
-In this github account you'll find mainly private repositories and ocasional public mirrors of those.
+---
 
-To learn more about me and my projects you can always check my website, and some rare projects also have their own dedicated page.
+## ✧ Featuring ✧
+  
+**In this github account you'll find mainly private repositories and ocasional public mirrors of those.** To learn more about me and my projects you can always check my website, and some rare projects also have their own dedicated page.
 
 Without further ado, I'd like to give you a tour upon this collection of projects.
+
+</div>
+
+---
+
+<br><br>
 
 <!-- ================================================== -->
 <!--                  REPOSITORIES                    -->
 <!-- ================================================== -->
 
+<div align="center">
+  
 ## 🗂️ Projects
 
-A collection of implementations and code for personal ideas I want to pursue.
+*A collection of implementations and code for personal ideas I want to pursue.*
+
+<br>
+</div>
 
 ### Computational Stylometry & Style Replication
 
@@ -66,9 +79,16 @@ An investigation into computational approaches to writing style and authorship.
 
 ---
 
+<div align="center">
+<br>
+  
 ## 🗂️ Experiments
 
-Smaller projects I made for fun.
+*Smaller projects I made for fun.*
+
+<br>
+</div>
+
 
 ### Hand Tracking & Interactive Computer Vision
 
