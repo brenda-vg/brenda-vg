@@ -26,24 +26,12 @@
 
 ## ✦ About
 
-I'm interested in understanding how computational systems learn, represent information, and interact with the world.
 
-My work and interests span **machine learning, natural language processing, computer vision, computational research, and creative applications of technology.**
+I'm Brenda, a Computer Engineering student interested in exploring the many ways technology can be used to understand, create, and interact with the world. I enjoy learning about different areas of computing, experimenting with new tools, and turning interesting ideas into small projects.
 
-I enjoy exploring the mechanisms behind the technologies I use: how models learn, how information is represented, how algorithms transform data, and how computational methods can be applied to questions that aren't necessarily technical in nature.
+I'm also extremely interested in storytelling, scenic arts, and the idea that everything is a performance.
 
-I approach development as both a practical discipline and a way of exploring ideas.
-
-<details>
-<summary><b>A little more about my approach</b></summary>
-
-I believe interesting problems often exist at the intersection of disciplines.
-
-My interests aren't limited to conventional software development. I'm particularly drawn to projects that connect computation with language, research, design, and artistic expression.
-
-I enjoy learning by experimenting, understanding the mechanisms behind existing technologies, and gradually turning ideas into working implementations.
-
-</details>
+Even this.
 
 ---
 
@@ -102,13 +90,6 @@ The project explores whether texts can be characterized through measurable lingu
 - Comparison of original and generated texts.
 - Visualization of computational representations.
 
-**Technologies**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
 [Repository — Coming soon]
 
 ---
@@ -129,12 +110,6 @@ Using visual information captured through a camera, the project investigates how
 - Gesture-based interaction.
 - Interactive visual systems.
 
-**Technologies**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
 [Repository — Coming soon]
 
 ---
@@ -154,13 +129,6 @@ Independent web development projects exploring the construction of personal digi
 - Responsive layouts.
 - Information organization and presentation.
 
-**Technologies**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
-
 [Personal Website](https://brendavaldez.fromtvault.com)
 
 ---
@@ -179,40 +147,8 @@ Independent web development projects exploring the construction of personal digi
 <!--                    STATISTICS                     -->
 <!-- ================================================== -->
 
-## 📊 GitHub Statistics
 
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=brenda-vg&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=54A0FF&icon_color=8EE8D0&text_color=27313D&include_all_commits=true&count_private=true" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brenda-vg&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=54A0FF&text_color=27313D&langs_count=8" />
-
-</div>
-
-### Contribution Streak
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=brenda-vg&hide_border=true&background=FFFFFF&ring=54A0FF&fire=8EE8D0&currStreakLabel=54A0FF&sideLabels=27313D&currStreakNum=27313D&sideNums=27313D&dates=687480" />
-
-</div>
-
-### Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=brenda-vg&bg_color=ffffff&color=27313D&line=54A0FF&point=8EE8D0&area=true&hide_border=true" width="100%" />
-
-</div>
-
-### GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=brenda-vg&theme=flat&no-frame=true&column=4&margin-w=10" width="100%" />
-
-</div>
-
+...
 ---
 
 <!-- ================================================== -->
@@ -221,21 +157,7 @@ Independent web development projects exploring the construction of personal digi
 
 ## 🧪 Experiments & Explorations
 
-Not every project starts with a defined research question or a finished implementation.
-
-This space also includes smaller experiments, technical exercises, prototypes, and investigations into tools or concepts that I find interesting.
-
-Some explorations may eventually develop into independent projects; others are simply opportunities to understand a particular technology more deeply.
-
-**Topics include:**
-
-- Neural network implementations.
-- Fine-tuning and model experimentation.
-- Computer vision prototypes.
-- Data processing and visualization.
-- Algorithmic experiments.
-- Interactive applications.
-- Small programming projects.
+...
 
 ---
 
@@ -264,13 +186,7 @@ Some topics I'm actively interested in understanding more deeply:
 
 ## ✨ Beyond Code
 
-I'm interested in technology beyond its immediate practical applications.
-
-I enjoy exploring the connections between computation, language, research, design, and artistic expression.
-
-This includes independent writing, visual experimentation, creative projects, and the use of computational tools as instruments for investigating and expressing ideas.
-
-Not everything I create fits into a conventional software development category, and I like keeping room for that.
+...
 
 ---
 
@@ -280,13 +196,7 @@ Not everything I create fits into a conventional software development category, 
 
 ## 🧭 Principles & Approach
 
-A few ideas that guide the way I approach technical work:
-
-- **Understand the mechanism.** I value understanding how a technology works, not just how to use its interface.
-- **Experiment deliberately.** Small experiments can be useful ways to test assumptions and explore unfamiliar concepts.
-- **Document the process.** Research and development should leave a trace of their methods, decisions, and results.
-- **Connect disciplines.** Interesting problems don't always fit neatly within one technical field.
-- **Build with curiosity.** Not every exploration needs to begin with a predetermined outcome.
+...
 
 ---
 
