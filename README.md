@@ -10,9 +10,11 @@
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Website-54A0FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://brendavaldez.fromtvault.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-8EE8D0?style=for-the-badge&logo=linkedin&logoColor=27313D)](https://www.linkedin.com/in/brenda-vg/)
-[![Email](https://img.shields.io/badge/Email-F5F7F8?style=for-the-badge&logo=gmail&logoColor=27313D)](mailto:brendavaldezguzman@gmail.com)
+<p>
+  <a href="https://brendavaldez.fromtvault.com">
+    <img src="https://img.shields.io/badge/Website-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF&logoColor=27313D" />
+  </a>
+</p>
 
 </div>
 
