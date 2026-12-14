@@ -10,9 +10,9 @@
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Website-54A0FF?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_WEBSITE_URL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-8EE8D0?style=for-the-badge&logo=linkedin&logoColor=27313D)](YOUR_LINKEDIN_URL)
-[![Email](https://img.shields.io/badge/Email-F5F7F8?style=for-the-badge&logo=gmail&logoColor=27313D)](mailto:YOUR_EMAIL)
+[![Website](https://img.shields.io/badge/Website-54A0FF?style=for-the-badge&logo=googlechrome&logoColor=white)](brendavaldez.fromtvault.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-8EE8D0?style=for-the-badge&logo=linkedin&logoColor=27313D)](https://www.linkedin.com/in/brenda-vg/)
+[![Email](https://img.shields.io/badge/Email-F5F7F8?style=for-the-badge&logo=gmail&logoColor=27313D)](mailto:brendavaldezguzman@gmail.com)
 
 </div>
 
@@ -227,7 +227,7 @@ Independent web development projects exploring the construction of personal digi
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
 
-[Personal Website](YOUR_WEBSITE_URL)
+[Personal Website](brendavaldez.fromtvault.com)
 
 ---
 
@@ -290,9 +290,9 @@ A growing collection of languages, frameworks, libraries, and tools used across 
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=54A0FF&icon_color=8EE8D0&text_color=27313D&include_all_commits=true&count_private=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=brenda-vg&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=54A0FF&icon_color=8EE8D0&text_color=27313D&include_all_commits=true&count_private=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=54A0FF&text_color=27313D&langs_count=8" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brenda-vg&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=54A0FF&text_color=27313D&langs_count=8" />
 
 </div>
 
@@ -300,7 +300,7 @@ A growing collection of languages, frameworks, libraries, and tools used across 
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true&background=FFFFFF&ring=54A0FF&fire=8EE8D0&currStreakLabel=54A0FF&sideLabels=27313D&currStreakNum=27313D&sideNums=27313D&dates=687480" />
+<img src="https://streak-stats.demolab.com?user=brenda-vg&hide_border=true&background=FFFFFF&ring=54A0FF&fire=8EE8D0&currStreakLabel=54A0FF&sideLabels=27313D&currStreakNum=27313D&sideNums=27313D&dates=687480" />
 
 </div>
 
@@ -308,7 +308,7 @@ A growing collection of languages, frameworks, libraries, and tools used across 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=ffffff&color=27313D&line=54A0FF&point=8EE8D0&area=true&hide_border=true" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=brenda-vg&bg_color=ffffff&color=27313D&line=54A0FF&point=8EE8D0&area=true&hide_border=true" width="100%" />
 
 </div>
 
@@ -316,7 +316,7 @@ A growing collection of languages, frameworks, libraries, and tools used across 
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=flat&no-frame=true&column=4&margin-w=10" width="100%" />
+<img src="https://github-profile-trophy.vercel.app/?username=brenda-vg&theme=flat&no-frame=true&column=4&margin-w=10" width="100%" />
 
 </div>
 
@@ -407,11 +407,11 @@ I'm always interested in research, development, and opportunities to work on int
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Personal%20Website-54A0FF?style=for-the-badge&logo=googlechrome&logoColor=white)](YOUR_WEBSITE_URL)
+[![Portfolio](https://img.shields.io/badge/Personal%20Website-54A0FF?style=for-the-badge&logo=googlechrome&logoColor=white)](brendavaldez.fromtvault.com)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-8EE8D0?style=for-the-badge&logo=linkedin&logoColor=27313D)](YOUR_LINKEDIN_URL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-8EE8D0?style=for-the-badge&logo=linkedin&logoColor=27313D)](https://www.linkedin.com/in/brenda-vg/)
 
-[![Email](https://img.shields.io/badge/Email-EDF2F5?style=for-the-badge&logo=gmail&logoColor=27313D)](mailto:YOUR_EMAIL)
+[![Email](https://img.shields.io/badge/Email-EDF2F5?style=for-the-badge&logo=gmail&logoColor=27313D)](mailto:brendavaldezguzman@gmail.com)
 
 </div>
 
@@ -429,6 +429,6 @@ I'm always interested in research, development, and opportunities to work on int
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=54A0FF&style=flat-square&label=Profile+Views" />
+<img src="https://komarev.com/ghpvc/?username=brenda-vg&color=54A0FF&style=flat-square&label=Profile+Views" />
 
 </div>
