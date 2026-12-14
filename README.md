@@ -72,75 +72,7 @@ I enjoy learning by experimenting, understanding the mechanisms behind existing 
 
 ## 🔬 Research & Technical Directions
 
-### 01. Machine Learning & Artificial Intelligence
-
-Exploring computational models capable of learning patterns from data and applying those patterns to different problems.
-
-**Areas of interest**
-
-- Neural networks and deep learning.
-- Model training and fine-tuning.
-- Transfer learning.
-- Representation learning.
-- Model evaluation.
-- Parameter-efficient fine-tuning.
-- Language model architectures.
-- Experimentation with open-source models.
-
-### 02. Natural Language Processing
-
-Investigating the computational properties of language and the ways machine learning can be used to process and analyze textual information.
-
-**Areas of interest**
-
-- Text classification and representation.
-- Computational linguistics.
-- Authorship attribution.
-- Stylometry.
-- Transformer architectures.
-- Large Language Models.
-- Text generation and analysis.
-- Semantic representations.
-
-### 03. Computer Vision
-
-Exploring computational methods for interpreting and interacting with visual information.
-
-**Areas of interest**
-
-- Image processing.
-- Feature extraction.
-- Object and hand tracking.
-- Real-time visual interaction.
-- Computer vision applications.
-- Human-computer interaction.
-
-### 04. Computational Research
-
-Using programming, data analysis, and computational experimentation to investigate research questions.
-
-**Areas of interest**
-
-- Data processing and exploration.
-- Quantitative analysis.
-- Algorithmic approaches.
-- Experimental design.
-- Statistical methods.
-- Computational text analysis.
-- Visualization and interpretation of results.
-
-### 05. Creative Computing
-
-Exploring the relationship between technology, interaction, and artistic expression.
-
-**Areas of interest**
-
-- Interactive applications.
-- Generative systems.
-- Visual experimentation.
-- Creative coding.
-- Human-computer interaction.
-- Computational approaches to artistic projects.
+...
 
 ---
 
@@ -239,48 +171,7 @@ Independent web development projects exploring the construction of personal digi
 
 ## 🧰 Technical Toolkit
 
-A growing collection of languages, frameworks, libraries, and tools used across research and development projects.
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,js,html,css&theme=light" />
-</p>
-
-### Machine Learning & Deep Learning
-
-<p>
-<img src="https://skillicons.dev/icons?i=pytorch&theme=light" />
-</p>
-
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![PEFT](https://img.shields.io/badge/PEFT-54A0FF?style=flat-square)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white)
-
-### Computer Vision
-
-![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat-square&logo=google&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-### Data Science & Research
-
-<p>
-<img src="https://skillicons.dev/icons?i=anaconda&theme=light" />
-</p>
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-### Development Tools & Environments
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,apple&theme=light" />
-</p>
-
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black)
+...
 
 ---
 
@@ -434,3 +325,52 @@ I'm always interested in research, development, and opportunities to work on int
 <img src="https://komarev.com/ghpvc/?username=brenda-vg&color=54A0FF&style=flat-square&label=Profile+Views" />
 
 </div>
+
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Assembly](https://img.shields.io/badge/Assembly-525252?style=flat)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-000000?style=flat&logo=json&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white)
+![Lex](https://img.shields.io/badge/Lex-6A737D?style=flat)
+![Flex](https://img.shields.io/badge/Flex-6A737D?style=flat)
+![Regular Expressions](https://img.shields.io/badge/Regular_Expressions-4285F4?style=flat)
+![Clang](https://img.shields.io/badge/Clang-262D3A?style=flat&logo=llvm&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![PEFT](https://img.shields.io/badge/PEFT-7B61FF?style=flat)
+![TRL](https://img.shields.io/badge/TRL-7B61FF?style=flat)
+![BitsAndBytes](https://img.shields.io/badge/BitsAndBytes-555555?style=flat)
+![Accelerate](https://img.shields.io/badge/Accelerate-555555?style=flat)
+![LoRA](https://img.shields.io/badge/LoRA-7B61FF?style=flat)
+![QLoRA](https://img.shields.io/badge/QLoRA-7B61FF?style=flat)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white)
+![FlashAttention](https://img.shields.io/badge/FlashAttention-555555?style=flat)
+![Llama](https://img.shields.io/badge/Llama-0467DF?style=flat)
+![Qwen](https://img.shields.io/badge/Qwen-5B5BD6?style=flat)
+![Neural Networks](https://img.shields.io/badge/Neural_Networks-8A2BE2?style=flat)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=flat&logo=scipy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
+![PyArrow](https://img.shields.io/badge/PyArrow-BC8F8F?style=flat)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-0097A7?style=flat)
+![npm](https://img.shields.io/badge/npm-CB3837?style=flat&logo=npm&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![Xcode](https://img.shields.io/badge/Xcode-147EFB?style=flat&logo=xcode&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-F05138?style=flat&logo=swift&logoColor=white)
+![Photoshop](https://img.shields.io/badge/Photoshop-001E36?style=flat&logo=adobephotoshop&logoColor=31A8FF)
