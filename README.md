@@ -10,7 +10,7 @@
 
 <br/>
 
-[![Website](https://img.shields.io/badge/Website-54A0FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.brendavaldez.fromtvault.com)
+[![Website](https://img.shields.io/badge/Website-54A0FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://brendavaldez.fromtvault.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-8EE8D0?style=for-the-badge&logo=linkedin&logoColor=27313D)](https://www.linkedin.com/in/brenda-vg/)
 [![Email](https://img.shields.io/badge/Email-F5F7F8?style=for-the-badge&logo=gmail&logoColor=27313D)](mailto:brendavaldezguzman@gmail.com)
 
@@ -227,7 +227,7 @@ Independent web development projects exploring the construction of personal digi
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=flat-square&logo=json&logoColor=white)
 
-[Personal Website](https://www.brendavaldez.fromtvault.com)
+[Personal Website](https://brendavaldez.fromtvault.com)
 
 ---
 
@@ -407,7 +407,7 @@ I'm always interested in research, development, and opportunities to work on int
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Personal%20Website-54A0FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.brendavaldez.fromtvault.com)
+[![Portfolio](https://img.shields.io/badge/Personal%20Website-54A0FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://brendavaldez.fromtvault.com)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-8EE8D0?style=for-the-badge&logo=linkedin&logoColor=27313D)](https://www.linkedin.com/in/brenda-vg/)
 
