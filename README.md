@@ -25,8 +25,7 @@
 <!-- ================================================== -->
 
 ## ✦ About
-
-
+  
 I'm Brenda, a Computer Engineering student interested in exploring the many ways technology can be used to understand, create, and interact with the world. I enjoy learning about different areas of computing, experimenting with new tools, and turning interesting ideas into small projects.
 
 I'm also extremely interested in storytelling, scenic arts, and the idea that everything is a performance.
@@ -39,62 +38,37 @@ Even this.
 <!--                    NAVIGATION                     -->
 <!-- ================================================== -->
 
-## ✧ Navigation
+## ✧ Featuring
 
-<div align="center">
+In this github account you'll find mainly private repositories and ocasional public mirrors of those.
 
-| | Section | | Section |
-|:---:|---|:---:|---|
-| 🔬 | [Research & Interests](#-research--technical-directions) | 🧰 | [Technical Toolkit](#-technical-toolkit) |
-| 🗂️ | [Selected Work](#-selected-work) | 📊 | [GitHub Statistics](#-github-statistics) |
-| 🧪 | [Experiments](#-experiments--explorations) | 📚 | [Currently Exploring](#-currently-exploring) |
-| ✨ | [Beyond Code](#-beyond-code) | 🌐 | [Connect](#-connect) |
+To learn more about me and my projects you can always check my website, and some rare projects also have their own dedicated page.
 
-</div>
-
----
+Without further ado, I'd like to give you a tour upon this collection of projects.
 
 <!-- ================================================== -->
-<!--                 RESEARCH AREAS                    -->
+<!--                  REPOSITORIES                    -->
 <!-- ================================================== -->
 
-## 🔬 Research & Technical Directions
+## 🗂️ Projects
 
-...
+A collection of implementations and code for personal ideas I want to pursue.
 
----
-
-<!-- ================================================== -->
-<!--                  FEATURED WORK                    -->
-<!-- ================================================== -->
-
-## 🗂️ Selected Work
-
-A collection of research projects, implementations, experiments, and independent explorations.
-
-### 🔬 Computational Stylometry
+### Computational Stylometry & Style Replication
 
 `Research` `Natural Language Processing` `Machine Learning`
 
 An investigation into computational approaches to writing style and authorship.
 
-The project explores whether texts can be characterized through measurable linguistic and statistical properties, and whether these properties can be used to investigate similarities between original and machine-generated writing.
-
-**Research directions**
-
-- Text corpus construction and preprocessing.
-- Quantitative characterization of writing style.
-- Feature extraction and representation.
-- Text classification and clustering.
-- Language model fine-tuning.
-- Comparison of original and generated texts.
-- Visualization of computational representations.
-
-[Repository — Coming soon]
+[Repository — Public Mirror Coming Soon]
 
 ---
 
-### 👁️ Hand Tracking & Interactive Computer Vision
+## 🗂️ Experiments
+
+Smaller projects I made for fun.
+
+### Hand Tracking & Interactive Computer Vision
 
 `Development` `Computer Vision` `Creative Computing`
 
@@ -102,62 +76,7 @@ An exploration of real-time computer vision through hand tracking and interactiv
 
 Using visual information captured through a camera, the project investigates how physical gestures can be translated into computational interactions.
 
-**Research and development directions**
-
-- Hand landmark detection.
-- Real-time tracking.
-- Visual data processing.
-- Gesture-based interaction.
-- Interactive visual systems.
-
 [Repository — Coming soon]
-
----
-
-### 💻 Personal Web Projects
-
-`Development` `Web Technologies` `Interface Design`
-
-Independent web development projects exploring the construction of personal digital spaces, interactive interfaces, and systems for organizing and presenting information.
-
-**Areas of exploration**
-
-- Front-end development.
-- JavaScript-based interactions.
-- Data-driven interfaces.
-- Dynamic content rendering.
-- Responsive layouts.
-- Information organization and presentation.
-
-[Personal Website](https://brendavaldez.fromtvault.com)
-
----
-
-<!-- ================================================== -->
-<!--                 TECHNICAL STACK                   -->
-<!-- ================================================== -->
-
-## 🧰 Technical Toolkit
-
-...
-
----
-
-<!-- ================================================== -->
-<!--                    STATISTICS                     -->
-<!-- ================================================== -->
-
-
-...
----
-
-<!-- ================================================== -->
-<!--                 EXPERIMENTS                       -->
-<!-- ================================================== -->
-
-## 🧪 Experiments & Explorations
-
-...
 
 ---
 
