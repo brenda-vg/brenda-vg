@@ -12,7 +12,7 @@
 
 <p>
   <a href="https://brendavaldez.fromtvault.com">
-    <img src="https://img.shields.io/badge/Website-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF&logoColor=27313D" />
+    <img src="icons/website.svg" alt="Website"/>
   </a>
 </p>
 
