@@ -81,26 +81,6 @@ Using visual information captured through a camera, the project investigates how
 ---
 
 <!-- ================================================== -->
-<!--                    CONNECT                        -->
-<!-- ================================================== -->
-
-## 🌐 Connect
-
-I'm always interested in research, development, and opportunities to work on interesting computational problems.
-
-<div align="center">
-
-[![Portfolio](https://img.shields.io/badge/Personal%20Website-54A0FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://brendavaldez.fromtvault.com)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-8EE8D0?style=for-the-badge&logo=linkedin&logoColor=27313D)](https://www.linkedin.com/in/brenda-vg/)
-
-[![Email](https://img.shields.io/badge/Email-EDF2F5?style=for-the-badge&logo=gmail&logoColor=27313D)](mailto:brendavaldezguzman@gmail.com)
-
-</div>
-
----
-
-<!-- ================================================== -->
 <!--                    FOOTER                         -->
 <!-- ================================================== -->
 
@@ -108,7 +88,7 @@ I'm always interested in research, development, and opportunities to work on int
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=ffffff&height=90&section=footer&text=Always%20learning%2C%20always%20building.&fontSize=16&fontColor=54A0FF&fontAlignY=60" />
 
-<sub>Independent research · Technical experiments · Creative explorations</sub>
+<sub>Research · Technical experiments · Creative explorations</sub>
 
 <br/>
 
