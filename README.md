@@ -151,8 +151,6 @@ I'm always interested in research, development, and opportunities to work on int
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=brenda-vg&color=54A0FF&style=flat-square&label=Profile+Views" />
-
 </div>
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
