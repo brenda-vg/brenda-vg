@@ -64,7 +64,7 @@ Without further ado, I'd like to give you a tour upon this collection of project
   
 ## 🗂️ Projects
 
-*A collection of implementations and code for personal ideas I want to pursue.*
+*Implementations and code for personal ideas I want to pursue.*
 
 <br>
 </div>
